@@ -28,12 +28,16 @@
 
 ## 下載
 
-| 檔案 | 給誰用 |
-|---|---|
-| [`dist/tmt-final-project-reviewer.zip`](https://github.com/tonnykuo/tmt-final-project-reviewer/raw/main/dist/tmt-final-project-reviewer.zip) | 支援 Skills 的 AI（Claude、ChatGPT 的 Skills 功能、Codex、Gemini CLI 等） |
-| [`prompt/tmt-final-project-reviewer-prompt.md`](https://github.com/tonnykuo/tmt-final-project-reviewer/raw/main/prompt/tmt-final-project-reviewer-prompt.md) | 其他所有 AI（單一檔案，上傳或貼上即可） |
+| 語言 | 檔案 | 給誰用 |
+|---|---|---|
+| 中文 | [`dist/tmt-final-project-reviewer.zip`](https://github.com/tonnykuo/tmt-final-project-reviewer/raw/main/dist/tmt-final-project-reviewer.zip) | 支援 Skills 的 AI（Claude、ChatGPT 的 Skills 功能、Codex、Gemini CLI 等） |
+| 中文 | [`prompt/tmt-final-project-reviewer-prompt.md`](https://github.com/tonnykuo/tmt-final-project-reviewer/raw/main/prompt/tmt-final-project-reviewer-prompt.md) | 其他所有 AI（單一檔案，上傳或貼上即可） |
+| English | [`dist/tmt-final-project-reviewer-en.zip`](https://github.com/tonnykuo/tmt-final-project-reviewer/raw/main/dist/tmt-final-project-reviewer-en.zip) | 同上，英文版 skill |
+| English | [`prompt/tmt-final-project-reviewer-prompt-en.md`](https://github.com/tonnykuo/tmt-final-project-reviewer/raw/main/prompt/tmt-final-project-reviewer-prompt-en.md) | 同上，英文單檔版 |
 
 不確定自己的 AI 支不支援 Skills，就用單檔版，兩個版本的內容相同。
+
+論文用英文寫，或你習慣用英文和 AI 討論，就下載英文版。英文版的 Checklist 與規準表是翻譯，和中文版有出入時以課堂發下的中文版為準。下面的安裝步驟兩種語言都一樣，只是檔名多了 `-en`。
 
 ## 安裝
 
@@ -95,8 +99,9 @@ skills/tmt-final-project-reviewer/
     ├── poster-rubric.md      海報展示評分規準
     ├── diagnosis.md          問題診斷表
     └── course-info.md        作業規範、期限、違規處理（每學期更新這一份）
-dist/                         打包好的 zip
-prompt/                       單檔版
+skills/tmt-final-project-reviewer-en/   英文版，結構相同
+dist/                         打包好的 zip（中、英各一）
+prompt/                       單檔版（中、英各一）
 tools/                        維護用的產生腳本
 ```
 
@@ -110,6 +115,8 @@ tools/                        維護用的產生腳本
 
 只改日期與週次時，直接編輯 `references/course-info.md`，再跑第 3 步。
 
+英文版是人工翻譯，第 2 步不會更新它。中文規準改了之後，要同步修改 `skills/tmt-final-project-reviewer-en/` 裡對應的檔案，再跑第 3 步。
+
 ## 來源與致謝
 
 Checklist 與評分規準表由授課教師郭孟倫依上課講義、歷年常見問題與方法論經典著作編製，Claude Opus 5.5 協助整理；法學部分由李淙源老師提供修訂意見。評分規準的部分要點整合自 Whalen, S., *Rubric from Contemporary Health Issues Research Paper*。
@@ -120,4 +127,26 @@ Checklist 與評分規準表由授課教師郭孟倫依上課講義、歷年常�
 
 ---
 
-**English summary.** A rubric-based review coach for the final research paper and poster of the NTHU course "Management and Technology Project". Install the zip as an Agent Skill, or upload the single-file prompt to any AI chat. It audits a draft against the course checklist, assigns a level and score band per rubric dimension with verbatim quotes as evidence, maps reviewer comments to the course worksheets, and runs mock poster Q&A. It does not write any part of the paper, it cannot verify that a reference exists, and its scores are for practice only.
+## English
+
+A rubric-based review coach for the final research paper and poster of the NTHU course "Management and Technology Project" (管理與科技專題). It audits a draft against the course Checklist, assigns a level and score range for each rubric dimension with verbatim quotes as evidence, maps reviewer comments to the course worksheets, and runs mock poster Q&A.
+
+It does not write any part of the paper, it cannot verify that a reference exists, and its scores are for practice only. The formal grade is the one given by the instructor and reviewers.
+
+**Download the English version**
+
+- Skill (for Claude, ChatGPT Skills, Codex, Gemini CLI, and other tools that support Agent Skills): [`dist/tmt-final-project-reviewer-en.zip`](https://github.com/tonnykuo/tmt-final-project-reviewer/raw/main/dist/tmt-final-project-reviewer-en.zip)
+- Single file (for any other AI chat): [`prompt/tmt-final-project-reviewer-prompt-en.md`](https://github.com/tonnykuo/tmt-final-project-reviewer/raw/main/prompt/tmt-final-project-reviewer-prompt-en.md)
+
+**Quick start with the single file**
+
+1. Open a new chat and upload the file.
+2. Type: "Please act as our review coach following this file."
+3. Paste or upload your draft or poster.
+
+**Before you use it**
+
+- Remove interview recordings, transcripts, and any personal data of interviewees or companies before uploading.
+- Using this tool counts as AI use. Record it in the appendix "AI Use Statement" (AI使用聲明) of your paper.
+- The English Checklist and rubric are translations. Where they differ from the Chinese versions handed out in class, the Chinese versions apply.
+- The length requirement is stated in Chinese characters (字). If you write in English, confirm the required word count with the instructor.
