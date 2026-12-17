@@ -1,30 +1,30 @@
 # 《管理與科技專題》期末專題審稿教練
 
-國立清華大學科技管理學院學士班《管理與科技專題》的期末專題審稿工具。把它裝進你常用的 AI，AI 就會依課程的 **Checklist 與評分規準表** 檢查你們小組的論文草稿與海報。
+這是國立清華大學科技管理學院學士班《管理與科技專題》的期末專題審稿工具。裝進你常用的 AI 之後，它會依課程的 Checklist 與評分規準表，檢查你們小組的論文草稿與海報。
 
 適用學期：115 學年度第 1 學期　｜　版本：v1.0（2026-12-17）
 
-## 它做什麼
+## 可以幫你們做什麼
 
-| 你說 | 它做的事 |
+| 你這樣說 | AI 會做的事 |
 |---|---|
 | 「幫我們對 Checklist」 | 逐項檢查 A–G 共 75 項，每個「通過」都附草稿原句，最後整理成檢核結果彙整表 |
 | 「用規準表幫我們評分」 | 七個面向各給等級與分數區間，引用草稿原句當依據，說明距離上一級還差什麼 |
 | 「幫我們看海報」「模擬評審提問」 | 依海報規準審研究設計與版面；扮演不同領域的評審，一次問一題，練習回應提問 |
-| 「這則評語是什麼意思」 | 對應到問題診斷表，告訴你問題出在哪裡、回頭看哪一份學習單、修訂的第一步 |
+| 「這則評語是什麼意思」 | 對應到問題診斷表，告訴你問題出在哪裡、要回頭看哪一份學習單、修訂從哪一步開始 |
 
-量化、質性、混合方法、法學研究四種路線都支援。
+量化、質性、混合方法、法學研究四種路線都適用。
 
-## 它不做什麼
+## 不會幫你們做的事
 
 - **不代寫。** 研究問題、研究缺口、假設推論、理論貢獻、結論、文獻清單，它都不會替你們寫。規準表面向七要求這些由小組自己提出，海報展的評審也會當場問。
-- **不保證文獻是真的。** AI 沒有打開原文就無法確認一筆文獻存在。它會挑出要優先查核的引註，查核要你們自己打開 PDF 做。
+- **不保證文獻是真的。** AI 沒有打開原文就無法確認一筆文獻存在。它會挑出要優先查核的引註，但查核還是得由你們自己打開 PDF 逐筆確認。
 - **不是正式成績。** AI 審稿意見是練習用的，可能誤判。正式成績以授課教師與評審的評分為準。課程的做法是：拿到 AI 的意見後，小組逐條判斷哪些成立、哪些是誤判。
 
 ## 使用前請先做兩件事
 
-1. **去識別化。** 訪談錄音、逐字稿、受訪者與企業的個資不要上傳到 AI。這是課程明列的違規情形。
-2. **記錄使用情形。** 使用這個工具屬於 AI 使用，要寫進論文附錄的「AI使用聲明」：用了什麼工具、用在哪個階段、怎麼查核它的意見。
+1. **去識別化。** 訪談錄音、逐字稿、受訪者與企業的個資不要上傳到 AI。課程規定，個資外流的作業得重新評分或不予計分。
+2. **記錄使用情形。** 用這個工具也算使用 AI，要寫進論文附錄的「AI使用聲明」：用了什麼工具、用在哪個階段、怎麼查核它的意見。
 
 ## 下載
 
@@ -33,7 +33,7 @@
 | [`dist/tmt-final-project-reviewer.zip`](https://github.com/tonnykuo/tmt-final-project-reviewer/raw/main/dist/tmt-final-project-reviewer.zip) | 支援 Skills 的 AI（Claude、ChatGPT 的 Skills 功能、Codex、Gemini CLI 等） |
 | [`prompt/tmt-final-project-reviewer-prompt.md`](https://github.com/tonnykuo/tmt-final-project-reviewer/raw/main/prompt/tmt-final-project-reviewer-prompt.md) | 其他所有 AI（單一檔案，上傳或貼上即可） |
 
-不確定自己的 AI 支不支援 Skills，就用單檔版，內容完全相同。
+不確定自己的 AI 支不支援 Skills，就用單檔版，兩個版本的內容相同。
 
 ## 安裝
 
@@ -50,13 +50,13 @@
 
 ### ChatGPT
 
-ChatGPT 的 Skills 功能依方案與版本開放。側邊欄有 Plugins → Skills 的話，選 Add → Upload from your computer，上傳同一個 zip。找不到這個選項就改用下面的單檔版。
+ChatGPT 不是每個方案都有 Skills 功能。側邊欄有 Plugins → Skills 的話，選 Add → Upload from your computer，上傳同一個 zip。找不到這個選項就改用下面的單檔版。
 
 官方說明：<https://help.openai.com/en/articles/20001066-skills-in-chatgpt>
 
 ### Claude Code、Codex CLI、Gemini CLI 等指令列工具
 
-這個 skill 採用 Agent Skills 開放格式（<https://agentskills.io>）。把 `skills/tmt-final-project-reviewer/` 整個資料夾放進該工具的 skills 目錄即可，例如 Claude Code 是 `~/.claude/skills/`。其他工具的目錄位置請查該工具的文件。
+這個 skill 採用 Agent Skills 開放格式（<https://agentskills.io>）。把 `skills/tmt-final-project-reviewer/` 整個資料夾放進工具的 skills 目錄，例如 Claude Code 是 `~/.claude/skills/`。其他工具放哪裡，請查各自的文件。
 
 ### 其他 AI（Gemini、Copilot、沒有 Skills 功能的 ChatGPT 等）：單檔版
 
@@ -112,7 +112,7 @@ tools/                        維護用的產生腳本
 
 ## 來源與致謝
 
-Checklist 與評分規準表由授課教師郭孟倫編製，係根據上課講義、歷年常見問題與方法論經典著作，由 Claude Opus 5.5 協助編列整理；法學部分由李淙源老師提供修訂意見。評分規準的部分要點整合自 Whalen, S., *Rubric from Contemporary Health Issues Research Paper*。
+Checklist 與評分規準表由授課教師郭孟倫依上課講義、歷年常見問題與方法論經典著作編製，Claude Opus 5.5 協助整理；法學部分由李淙源老師提供修訂意見。評分規準的部分要點整合自 Whalen, S., *Rubric from Contemporary Health Issues Research Paper*。
 
 ## 使用範圍
 
